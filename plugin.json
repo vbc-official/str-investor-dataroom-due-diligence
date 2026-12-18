@@ -1,0 +1,17 @@
+{
+  "name": "str-investor-dataroom-due-diligence",
+  "displayName": "Organizing an Investor-Ready Data Room for Due Diligence (Tổ chức Data Room chuẩn nhà đầu tư phục vụ thẩm định Due Diligence)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-investor-dataroom-due-diligence",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Organizing an Investor-Ready Data Room for Due Diligence | Tổ chức Data Room chuẩn nhà đầu tư phục vụ thẩm định Due Diligence - Thiết lập kho tài liệu thẩm định đầu tư gọn gàng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-investor-dataroom-due-diligence (Tổ chức Data Room chuẩn nhà đầu tư phục vụ thẩm định Due Diligence) to my current task",
+    "Validate inputs and checklist for str-investor-dataroom-due-diligence"
+  ]
+}
